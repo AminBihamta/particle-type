@@ -10,9 +10,3 @@ The Geist font is built into the page under the SIL Open Font License 1.1.
 ## Run it
 
 Open `index.html` in a browser.
-
-## Host it on Vercel
-
-1. In this folder, run `npx vercel --prod`, sign in and accept the defaults.
-2. In the new Vercel project, open Settings, then Domains, and add `particle-type.aminbihamta.com`.
-3. The domain already uses Vercel's DNS, so use the Vercel account that holds it and there is no DNS record to add by hand.
